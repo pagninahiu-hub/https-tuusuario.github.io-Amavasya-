@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amavasya — Pastelería Cute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff8fb;
+      --pink-1:#ffd6e8;
+      --pink-2:#ffb7d0;
+      --mint:#d8fff2;
+      --lavender:#f5e8ff;
+      --cream:#fff3e6;
+      --chocolate:#5a3e36;
+      --accent: linear-gradient(135deg,var(--pink-1),var(--lavender));
+      --rounded:20px;
+      --shadow:0 8px 22px rgba(0,0,0,0.08);
+    }
+
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#fffafc);
+      font-family:'Poppins',sans-serif;
+      color:var(--chocolate);
+      overflow-x:hidden;
+    }
+
+    header{
+      display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:var(--accent);box-shadow:var(--shadow);
+    }
+    header h1{
+      font-family:'Pacifico',cursive;font-size:28px;margin:0;color:#5a3e36;
+    }
+    nav a{
+      text-decoration:none;margin:0 10px;color:#5a3e36;font-weight:600;padding:8px 14px;border-radius:14px;
+    }
+    nav a:hover{background:rgba(255,255,255,0.6)}
+
+    .hero{
+      display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;padding:40px 20px;text-align:center;
+    }
+    .hero img{
+      width:300px;border-radius:var(--rounded);box-shadow:var(--shadow);
+    }
+    .hero h2{
+      font-family:'Pacifico',cursive;font-size:40px;color:#ff6fae;margin-bottom:10px;
+    }
+    .hero p{max-width:480px;margin:0 auto 16px;color:#6b4c47;font-size:18px;}
+    .cta{
+      background:var(--pink-2);color:#fff;padding:12px 20px;border-radius:20px;text-decoration:none;font-weight:600;box-shadow:var(--shadow);
+    }
+
+    section{padding:40px 20px;max-width:1100px;margin:auto;}
+    h3{font-family:'Pacifico';color:#ff6fae;text-align:center;margin-bottom:30px;}
+
+    .products{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;
+    }
+    .card{
+      background:#fff;border-radius:var(--rounded);padding:18px;text-align:center;box-shadow:var(--shadow);
+    }
+    .card img{width:100%;height:200px;object-fit:cover;border-radius:14px;margin-bottom:10px;}
+    .price{font-weight:700;color:#ff6fae;}
+
+    .gallery{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;
+    }
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:var(--rounded);box-shadow:var(--shadow)}
+
+    .about{display:flex;flex-wrap:wrap;align-items:center;gap:30px;}
+    .about img{width:300px;border-radius:var(--rounded);box-shadow:var(--shadow)}
+    .about p{flex:1;min-width:280px;font-size:18px;color:#5a3e36;}
+
+    form{display:grid;gap:12px;max-width:500px;margin:0 auto;}
+    input,textarea{padding:12px;border-radius:14px;border:1px solid #ffd6e8;font-family:inherit;}
+    button{background:var(--accent);border:none;padding:12px;border-radius:18px;font-weight:700;color:#5a3e36;cursor:pointer;}
+    button:hover{opacity:0.9;}
+
+    footer{text-align:center;padding:20px;background:var(--lavender);color:#5a3e36;font-size:14px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Amavasya</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#sobre">Sobre nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div>
+      <h2>Pasteles que endulzan el alma 🍰</h2>
+      <p>Bienvenida a Amavasya, tu rincón de dulzura y fantasía. Creamos tortas, cupcakes, galletas, etc con amor y mucho color pastel.</p>
+      <a class="cta" href="#productos">Ver productos</a>
+    </div>
+    <img src="OIP__1_-removebg-preview (1).png" alt="Pastel de fresas">
+  </section>
+
+  <section id="productos">
+    <h2>Nuestros Productos</h3>
+    <div class="products">
+      <div class="card">
+        <img src=https://canalcocina.es/medias/images/0001056192DulcesInfaliblesS01E007TartaFresasHCLEAN03.jpg alt="Torta de fresa">
+        <h4>Torta de Fresa</h4>
+        <p class="price">$3200</p>
+      </div>
+      <div class="card">
+        <img src=https://cdn.britannica.com/06/237806-050-1259D5A7/Colorful-stack-of-macaron-pastries-on-a-table.jpg alt="Macarons">
+        <h4>Macarons Surtidos</h4>
+        <p class="price">$1200 (x12)</p>
+      </div>
+      <div class="card">
+        <img src=https://estag.fimagenes.com/img/2/1/T/7/Y/1T7Y_900.jpg alt="Cupcakes">
+        <h4>Cupcakes decorados</h4>
+        <p class="price">$250 (unidad)</p>
+      </div>
+      <div class="card">
+        <img src=https://img.freepik.com/foto-gratis/delicioso-arreglo-galletas-decoradas_23-2150714602.jpg alt="Galletas">
+        <h4>Galletas decoradas</h4>
+        <p class="price">$380 (pack 6)</p>
+      </div>
+    </div>
+  </section>
+  <section id="otros de nuestros productos">
+    <h2>otros de nuestros productos</h2>
+
+    <div class="products">
+      <div class="card">
+        <img src=https://tse1.mm.bing.net/th/id/OIP.4dOUC1EDr5iBOfQfZv_k-gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3g alt="scon de queso">
+        <h4>scon de queso</h4>
+        <p class="price">$1400 c/u</p>
+      </div>
+      <div class="card">
+        <img src=https://cdn2.cocinadelirante.com/sites/default/files/images/2018/04/roles-de-canela-receta-facil-cinnamon-rolls.jpg alt="rol de canela">
+        <h4>rol de canela</h4>
+        <p class="price">$1900 c/u (x12)</p>
+      </div>
+      <div class="card">
+        <img src=https://th.bing.com/th/id/OIP.zsypm9f0ow96_fB057V9kgHaE8?w=260&h=180&c=7&r=0&o=7&pid=1.7&rm=3 alt="croissant relleno">
+        <h4>croissant relleno</h4>
+        <p class="price">$3000 (unidad)</p>
+      </div>
+      <div class="card">
+        <img src=https://th.bing.com/th/id/OIP.hjt5fn-EudqLpBS5zjNoMQHaLL?w=191&h=289&c=7&r=0&o=7&pid=1.7&rm=3 alt="brownie">
+        <h4>brownies</h4>
+        <p class="price">$380 (pack 3)</p>
+      </div>
+    </div>
+ 
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nosotros</h2>
+    <div class="about">
+      <img src="Diseño sin título (2).png" alt="pastelera">
+      <p>"Amavasya nació una tarde lluviosa de otoño, cuando nuestra fundadora, Sofía, decidió convertir su pasión por los postres en un pequeño rincón de magia. Inspirada por los colores pastel de las hojas caídas y los aromas dulces de su cocina, comenzó a crear tortas y galletas con formas tiernas y detalles que alegraran el corazón. Cada receta fue probada una y otra vez, hasta lograr ese equilibrio perfecto entre sabor y estética kawaii. Desde entonces, Amavasya se convirtió en un lugar donde los sueños se hornean y cada dulce cuenta su propia historia 💕🍰." 💕</p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h3>Contacto</h3>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="tel" name="telefono" placeholder="Teléfono" required>
+      <input type="text" name="pedido" placeholder="Pedido o producto" required>
+      <textarea name="mensaje" placeholder="Detalles del pedido"></textarea>
+      <button type="submit">Enviar Pedido 🍓</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Amavasya Pastelería — Hecho con amor y azúcar 💗
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const nombre=e.target.nombre.value;
+      alert('¡Gracias por tu pedido, '+nombre+'! 💖 Nos pondremos en contacto pronto.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
